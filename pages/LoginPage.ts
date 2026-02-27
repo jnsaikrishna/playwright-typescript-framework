@@ -7,9 +7,9 @@ export class LoginPage{
         this.page = page;
     }
 
-    async navigate(){
-        await this.page.goto('/');
-    }
+   async navigate(){
+    await this.page.goto(process.env.BASE_URL!);
+}
 
     async login(username: string, password: string){
         await this.page.getByPlaceholder('Username').fill(username);
